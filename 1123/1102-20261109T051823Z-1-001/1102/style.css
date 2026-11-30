@@ -1,0 +1,218 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+ body{background-color: beige;}
+
+ header{
+     background-color: rgb(245, 236, 227);
+     height: 80px;
+     width: 100%;
+     position: fixed;
+     
+    }
+
+    h1{
+        color: rgb(128, 197, 253);
+        position: absolute;
+        left: 120px; 
+        top: 0;
+       line-height: 80px;
+       background-image: url(image/41a024.svg);
+       background-size: cover;
+       background-repeat: no-repeat;
+       background-position: center;
+       width: 210px;
+       text-indent: -9999%;}
+       
+       header ul{
+           position: absolute;
+           right: 5vw;
+           top: 0;
+           line-height: 80px;} 
+
+      header li{
+          display: inline;
+          margin: 4vw;}
+
+      header a{
+          color: rgba(53, 137, 247, 0.993);
+          text-decoration: dotted;}
+
+      header a:hover{
+          color: rgba(67, 252, 11, 0.993);
+          text-decoration: underline;
+      }
+            .news{
+                background-color: rgb(7, 30, 51);
+            color: rgb(137, 202, 94);
+            height: 95vh;
+            background-image:url(image/7.jpg) ;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            } 
+            
+       
+        .news h2{
+            font-size: 40px;
+            margin-top: 60px;
+        }
+        .news p{
+            color: rgb(113, 184, 243);
+            font-size: 20px;
+            margin: 25px 0px;
+        }
+        .news a{
+            color: rgb(197, 125, 194);
+            text-decoration: none;
+            border: 1px #a9c1e7 solid;
+            padding: 10px 20px;
+            border-radius: 6px;
+        }
+        .slogan{
+            background-color: rgb(180, 226, 149);
+            color: rgb(59, 122, 17); 
+            height: 20vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 60px;
+            line-height: 1.8em;
+        
+        
+        }
+      }
+     .slogan{
+        background-color: rgb(149, 226, 213);
+        color: rgb(50, 121, 226); 
+        height: 20vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font: size 60px
+        line-height: 1.8em;
+
+     }
+     .shop{
+         display: flex;
+     }
+     .shop img{
+         width: 50%;
+     }
+     .info{
+         width: 50%;
+         background-color: rgb(245, 248, 247);
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         justify-content: center;
+     }
+
+     .info h2{
+         font-size: 25px;
+         margin-bottom: 30;
+
+        }
+
+        .info P{
+            text-align: 40px;
+            line-height: 2em;
+        }
+        .newslitter{
+            display: flex;
+            background-color: rgb(167, 236, 238);
+            justify-content: space-between;
+            align-items: center;
+            padding: 100px 180px 80px
+        }
+
+        .product div{
+            width: 100px;
+            text-align: center
+        }
+
+        .product img{
+            width: 50%;
+            border-radius: 10px;
+        }
+
+        .product h3{
+            font-size: 20px;
+            margin: 20PX 0;
+        }
+
+        .product P{
+            font-size: 14px;
+            line-height: 1.6em;
+        }
+
+         .footer{
+            background-color: #a9c1e7;
+            color: rgb(21, 104, 228);
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+
+        }
+
+        .menu{
+            display: none;
+            /*關於這間店的物品而且有各式各樣的動物*/
+        }
+
+        @media screen and(max-width768px) {
+            header ul{
+                display: none;
+            }
+            header h1{
+                left: 50%;
+                transform: translate(-50%);
+            }
+
+            .menu{
+                display: block;
+                background-color: transparent;
+                color: rgb(185, 43, 241);
+                font-size: 35px;
+                position: absolute;
+            }
+
+            
+            
+        }
+
+
+        
+         
+         
+    
+         
+
+     
+
+         
+         
+     
+
+       
+    
+
+
+        
+        
+    
+        
+        
+        
+        
+
+    
